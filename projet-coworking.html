@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organisation informatique d’un espace de coworking | Andrés Cordero</title>
+  <meta name="description" content="SAÉ 2.03 : deux serveurs Ubuntu virtualisés (Apache/PHP et MySQL) pour un espace de coworking à Montpellier. Mon rôle : documentation, tests et soutenance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="header">
+    <a class="marca" href="index.html">Andrés Cordero</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="surmoi.html">À propos</a>
+      <a href="experiences.html" aria-current="true">Projets</a>
+      <a href="coordonnees.html">Coordonnées</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <article class="carte fiche">
+      <a class="retour" href="experiences.html">Retour aux projets</a>
+      <h1>Organisation informatique d’un espace de coworking</h1>
+      <p class="resume">Installation d’un environnement LAMP (Linux, Apache, MySQL, PHP).</p>
+
+      <h2>Contexte</h2>
+      <p>SAÉ 2.03 (IUT Montpellier-Sète)&nbsp;: mise en place de l’infrastructure informatique d’un espace de coworking au centre de Montpellier.</p>
+      <p>Projet d’équipe de quatre personnes, avec deux serveurs Ubuntu virtualisés sur un réseau privé&nbsp;: un serveur web (Apache/PHP) et un serveur de base de données (MySQL), qui affichent ensemble un prototype fonctionnel.</p>
+      <a href="https://www.ibm.com/fr-fr/think/topics/lamp-stack" target="_blank" rel="noopener noreferrer">
+        <img src="ressources/photos/coworking/code.png" width="1200" height="650" loading="lazy" alt="Logo de la pile LAMP : Linux, Apache, MySQL, PHP. Lien vers une présentation de la pile LAMP (nouvel onglet).">
+      </a>
+
+      <h2>Mon rôle</h2>
+      <p>Dans l’équipe, j’ai pris en charge presque toute la partie documentation, tests et présentation&nbsp;:</p>
+      <ul>
+        <li>Rédaction du dossier d’architecture réseau et système (livrable de l’étape 3).</li>
+        <li>Tests de configuration (connectivité entre les machines) et tests de mise à jour de la base de données.</li>
+        <li>Traduction de la documentation en anglais.</li>
+        <li>Préparation et réalisation de la soutenance orale.</li>
+      </ul>
+
+      <h2>Technologies</h2>
+      <ul>
+        <li>VirtualBox, Ubuntu 24.04, Apache2, PHP (PDO), MySQL, DBeaver, FileZilla (FTP), pare-feu ufw, HTML/CSS.</li>
+      </ul>
+
+      <h2>Difficultés et apprentissages</h2>
+      <p>Faire communiquer deux machines virtuelles a demandé de bien comprendre le réseau&nbsp;: réseau privé hôte, ouverture de MySQL aux connexions distantes, droits d’accès par adresse IP et règles de pare-feu. J’ai aussi appris à documenter une procédure technique pour qu’elle soit reproductible par d’autres, et à la présenter à l’oral, en français comme en anglais.</p>
+
+      <h2>Traces</h2>
+      <div class="liens">
+        <a class="boton" href="https://docs.google.com/document/d/1iuTK0OrVMPD7z8PkUg5kS-lGY0eo5AoIDMulrbrX11M/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Lire la documentation<span class="sr-only"> (nouvel onglet)</span></a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

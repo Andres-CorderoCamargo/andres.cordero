@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Développement d’un jeu vidéo | Andrés Cordero</title>
+  <meta name="description" content="Sebas Adventure : jeu de plateforme 2D basé sur la vitesse et l’inertie, réalisé seul avec Godot 4. Démo jouable en ligne.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="header">
+    <a class="marca" href="index.html">Andrés Cordero</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="surmoi.html">À propos</a>
+      <a href="experiences.html" aria-current="true">Projets</a>
+      <a href="coordonnees.html">Coordonnées</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <article class="carte fiche">
+      <a class="retour" href="experiences.html">Retour aux projets</a>
+      <h1>Développement d’un jeu vidéo</h1>
+      <p class="resume">Création d’un jeu de plateforme 2D basé sur l’inertie, avec Godot 4.</p>
+
+      <h2>Contexte</h2>
+      <p>Projet personnel en cours de développement&nbsp;: un jeu de plateforme 2D axé sur la vitesse et l’inertie, inspiré des classiques de l’ère 16 bits, réalisé avec Godot 4. Le personnage garde son élan dans les pentes et les virages. Il court, roule, escalade les murs, ramasse des anneaux et affronte des ennemis.</p>
+      <a href="https://github.com/Andres-CorderoCamargo/Sebas-Adventure" target="_blank" rel="noopener noreferrer">
+        <img src="ressources/photos/jeu/fv.png" width="1811" height="873" loading="lazy" alt="Capture de Sebas Adventure : le renard vert Sebas devant une rangée d’anneaux, avec le score, le nombre d’anneaux et les vies affichés. Lien vers le dépôt GitHub (nouvel onglet).">
+      </a>
+
+      <h2>Mon rôle</h2>
+      <p>Je réalise seul l’ensemble du projet&nbsp;:</p>
+      <ul>
+        <li><strong>Programmation</strong>&nbsp;: physique du personnage, compétences (double saut, course rapide, Spin Dash, escalade, Stomp), système d’anneaux et de vies, combats, menus, interface en jeu.</li>
+        <li><strong>Ennemis</strong>&nbsp;: comportements de patrouille et gestion des dégâts.</li>
+        <li><strong>Création artistique</strong>&nbsp;: sprites, sons et musique originaux, ainsi que l’histoire et les niveaux.</li>
+      </ul>
+
+      <h2>Technologies</h2>
+      <ul>
+        <li>Godot 4, GDScript, Git/GitHub.</li>
+      </ul>
+
+      <h2>Difficultés et apprentissages</h2>
+      <p>La plus grande difficulté a été de concevoir une physique fidèle à l’inertie&nbsp;: la vitesse doit se conserver ou se perdre selon les pentes, les virages et les montées. Pour gérer les nombreuses actions du personnage, j’ai structuré son comportement avec des états (marche, roulade, escalade, esquive, etc.). Pour les ennemis, j’ai prévu une classe de base dont héritent des variantes aux comportements différents. Ce projet m’a appris à mener un jeu de A à Z, de la conception des mécaniques jusqu’à l’identité visuelle et sonore.</p>
+
+      <h2>Traces</h2>
+      <div class="liens">
+        <a class="boton" href="https://andres-corderocamargo.github.io/testAdventure/" target="_blank" rel="noopener noreferrer">Jouer à la démo en ligne<span class="sr-only"> (nouvel onglet)</span></a>
+        <a class="boton secondaire" href="https://github.com/Andres-CorderoCamargo/Sebas-Adventure" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub<span class="sr-only"> (nouvel onglet)</span></a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

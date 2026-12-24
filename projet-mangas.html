@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site e-commerce de mangas | Andrés Cordero</title>
+  <meta name="description" content="Projet R3.01 : site e-commerce de mangas en PHP (architecture MVC), développé en équipe de trois. Mon rôle : catalogue, comptes utilisateurs et panier.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="header">
+    <a class="marca" href="index.html">Andrés Cordero</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="surmoi.html">À propos</a>
+      <a href="experiences.html" aria-current="true">Projets</a>
+      <a href="coordonnees.html">Coordonnées</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <article class="carte fiche">
+      <a class="retour" href="experiences.html">Retour aux projets</a>
+      <h1>Site e-commerce de mangas</h1>
+      <p class="resume">Développement d’un site e-commerce en PHP avec une architecture MVC.</p>
+
+      <h2>Contexte</h2>
+      <p>Projet web R3.01 (BUT 2 Informatique, IUT Montpellier-Sète)&nbsp;: site de commerce électronique de mangas développé en équipe de trois, en PHP avec une architecture MVC. Le site propose un catalogue avec recherche, un panier accessible sans connexion, des comptes utilisateurs, des commandes et une partie administration. Il est déployé sur le serveur webinfo de l’IUT.</p>
+      <a href="https://webinfo.iutmontp.univ-montp2.fr/~abdourahimis/BoutiqueManga/web/controleurFrontal.php" target="_blank" rel="noopener noreferrer">
+        <img src="ressources/photos/manga/site.png" width="1207" height="876" loading="lazy" alt="Page du catalogue de la Boutique Manga avec sa barre de recherche et des couvertures de mangas. Lien vers le site déployé (nouvel onglet).">
+      </a>
+
+      <h2>Mon rôle</h2>
+      <p>J’ai travaillé sur trois parties du site&nbsp;:</p>
+      <ul>
+        <li><strong>Catalogue et produits</strong>&nbsp;: modèle, repository, contrôleur et vues (liste, détail), puis formulaires de création et de mise à jour réservés aux administrateurs, avec contrôle strict des données saisies.</li>
+        <li><strong>Comptes utilisateurs</strong>&nbsp;: contrôleur, formulaires et repository, avec la sécurité associée.</li>
+        <li><strong>Panier</strong>&nbsp;: fonctionnalité ajoutée en plus des consignes, la gestion de plusieurs exemplaires d’un même manga, en modifiant le code existant.</li>
+      </ul>
+
+      <h2>Technologies</h2>
+      <ul>
+        <li>PHP (POO, architecture MVC), PDO/MySQL, HTML/CSS, Git/GitLab, Apache (déploiement webinfo).</li>
+      </ul>
+
+      <h2>Difficultés et apprentissages</h2>
+      <p>J’ai appris à structurer une application selon le modèle MVC (entités, repositories, contrôleurs, vues) et à sécuriser les formulaires&nbsp;: vérification des entrées, jetons CSRF, mots de passe hachés, contrôle des rôles. Ajouter la gestion des quantités dans le panier m’a aussi appris à modifier du code déjà écrit, en comprenant l’existant avant d’y toucher, plutôt qu’à partir d’une page blanche. Enfin, le travail en équipe sur GitLab m’a habitué à répartir les modules et à intégrer le code de chacun.</p>
+
+      <h2>Traces</h2>
+      <div class="liens">
+        <a class="boton" href="https://github.com/Andres-CorderoCamargo/AnimeStore" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub<span class="sr-only"> (nouvel onglet)</span></a>
+        <a class="boton" href="https://webinfo.iutmontp.univ-montp2.fr/~abdourahimis/BoutiqueManga/web/controleurFrontal.php" target="_blank" rel="noopener noreferrer">Voir le site déployé<span class="sr-only"> (nouvel onglet)</span></a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

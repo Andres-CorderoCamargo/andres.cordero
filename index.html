@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Andrés Cordero</title>
+  <meta name="description" content="Portfolio d’Andrés Cordero, étudiant en BUT Informatique à Montpellier, en recherche d’une alternance en cybersécurité.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="header">
+    <a class="marca" href="index.html">Andrés Cordero</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="surmoi.html">À propos</a>
+      <a href="experiences.html">Projets</a>
+      <a href="coordonnees.html">Coordonnées</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <section class="carte hero">
+      <div class="orbita">
+          <svg viewBox="0 0 400 400" aria-hidden="true">
+            <g class="giro a">
+              <circle class="aro" cx="200" cy="200" r="190" pathLength="100" stroke-dasharray="94 6" stroke-dashoffset="-3"/>
+              <circle class="nodo" cx="382" cy="200" r="10"/>
+            </g>
+            <g class="giro b">
+              <circle class="aro" cx="200" cy="200" r="160" pathLength="100" stroke-dasharray="92 8" stroke-dashoffset="-4"/>
+              <circle class="nodo" cx="350" cy="200" r="10"/>
+            </g>
+            <g class="giro c">
+              <circle class="aro" cx="200" cy="200" r="130" pathLength="100" stroke-dasharray="90 10" stroke-dashoffset="-5"/>
+              <circle class="nodo" cx="322" cy="200" r="10"/>
+            </g>
+          </svg>
+          <img class="foto" src="ressources/photos/photo.png" width="635" height="847" alt="Portrait d’Andrés Cordero">
+        </div>
+      <div>
+        <h1>Bonjour, je suis Andrés Cordero</h1>
+        <p>Étudiant en deuxième année de BUT Informatique à Montpellier, spécialisé dans la cybersécurité, actuellement en recherche d’un contrat d’alternance. Passionné par l’exploration et l’apprentissage de nouveaux langages de programmation.</p>
+        <div class="actions">
+          <a class="boton" href="experiences.html">Voir mes projets</a>
+          <a class="boton secondaire" href="coordonnees.html">Me contacter</a>
+          <details class="cv">
+            <summary class="boton secondaire">Télécharger mon CV</summary>
+            <a href="ressources/cv/cv-CA-alternance.pdf" download="cv-CA-alternance.pdf">CV alternance</a>
+            <a href="ressources/cv/cv-CA-stage.pdf" download="cv-CA-stage.pdf">CV stage</a>
+          </details>
+        </div>
+      </div>
+    </section>
+    <a class="boton jeuxvideo" href="https://andres-corderocamargo.github.io/testAdventure/" target="_blank" rel="noopener noreferrer">Jouer à ma démo<span class="sr-only"> (nouvel onglet)</span></a>
+  </main>
+</body>
+</html>
